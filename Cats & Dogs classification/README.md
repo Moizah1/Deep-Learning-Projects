@@ -13,3 +13,19 @@ A deep learning image classifier that tells cats from dogs, built with **TensorF
 | Image Processing | OpenCV, PIL (Pillow)                              |
 | Dataset          | [Kaggle Dogs vs. Cats](https://www.kaggle.com/c/dogs-vs-cats/data) |
 | Evaluation       | Accuracy, Precision, Recall, F1, ROC-AUC          |
+
+## Project Structure
+
+```
+.
+├── cats_vs_dogs_classifier.ipynb   # main notebook (end-to-end pipeline)
+├── README.md
+├── data/                           # raw Kaggle download (created by notebook)
+├── dataset/                        # cleaned train/val/test split (created by notebook)
+│   ├── train/{cats,dogs}/
+│   ├── val/{cats,dogs}/
+│   └── test/{cats,dogs}/
+├── baseline_cnn.keras              # saved baseline model (after training)
+└── cats_vs_dogs_mobilenetv2.keras  # saved final model (after training)
+```
+
