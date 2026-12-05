@@ -76,3 +76,11 @@ Run the cells top to bottom.
    - *Stage 2:* unfreeze the top ~30 layers (BatchNorm kept frozen) and fine-tune at lr = 1e-5.
 7. **Training aids:** EarlyStopping, ReduceLROnPlateau and ModelCheckpoint, all monitoring validation loss.
 8. **Evaluation:** metrics on the held-out test set, confusion matrices, ROC curves and an error analysis of misclassified images.
+
+## Results
+
+| Model                    | Accuracy | Precision | Recall | F1 |
+|--------------------------|:--------:|:---------:|:------:|:--:|
+| Baseline CNN             |    0.9296     |     0.9345     |   0.924    | 0.9292  |
+| MobileNetV2 (fine-tuned) |    0.9896     |     0.9834     |   0.996    | 0.9897  |
+
