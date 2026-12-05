@@ -36,3 +36,27 @@ A deep learning image classifier that tells cats from dogs, built with **TensorF
 - A few files in the dataset are corrupt; the notebook verifies every image with PIL and OpenCV and skips unreadable ones.
 - **Class encoding:** `cats = 0`, `dogs = 1` (Keras sorts folders alphabetically). Dog is the positive class for precision / recall / F1.
 
+## Setup
+
+### 1. Install dependencies
+
+```bash
+python -m venv venv
+source venv/bin/activate          # Windows: venv\Scripts\activate
+pip install tensorflow opencv-python pillow scikit-learn matplotlib seaborn pandas jupyter kaggle
+```
+
+A GPU is strongly recommended (a free Google Colab GPU works well). On CPU, reduce `IMG_SIZE` or the number of epochs.
+
+### 2. Get the dataset
+
+**Option A: Kaggle API (automatic, done inside the notebook)**
+
+1. On Kaggle go to *Settings → Create New Token* to download `kaggle.json`.
+2. Place it at `~/.kaggle/kaggle.json` (Windows: `C:\Users\<you>\.kaggle\kaggle.json`).
+3. **Accept the competition rules** on the [dataset page](https://www.kaggle.com/c/dogs-vs-cats/data). Without this the download fails with a 403 error.
+
+**Option B: Manual download**
+
+Download `train.zip` from the dataset page and put it in a `data/` folder next to the notebook. The notebook extracts it for you.
+
