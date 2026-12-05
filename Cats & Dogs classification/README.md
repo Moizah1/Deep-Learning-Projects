@@ -28,4 +28,11 @@ A deep learning image classifier that tells cats from dogs, built with **TensorF
 ├── baseline_cnn.keras              # saved baseline model (after training)
 └── cats_vs_dogs_mobilenetv2.keras  # saved final model (after training)
 ```
+## Dataset
+
+- **Source:** Kaggle *Dogs vs. Cats* competition: 25,000 labeled training images (12,500 cats, 12,500 dogs), named `cat.N.jpg` / `dog.N.jpg`.
+- **Split used here:** 80% train / 10% validation / 10% test, stratified per class (seed = 42).
+- The Kaggle `test1.zip` is unlabeled, so the test set is carved out of the labeled training images.
+- A few files in the dataset are corrupt; the notebook verifies every image with PIL and OpenCV and skips unreadable ones.
+- **Class encoding:** `cats = 0`, `dogs = 1` (Keras sorts folders alphabetically). Dog is the positive class for precision / recall / F1.
 
