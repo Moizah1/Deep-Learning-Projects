@@ -84,3 +84,32 @@ Run the cells top to bottom.
 | Baseline CNN             |    0.9296     |     0.9345     |   0.924    | 0.9292  |
 | MobileNetV2 (fine-tuned) |    0.9896     |     0.9834     |   0.996    | 0.9897  |
 
+## Using the Trained Model
+
+Predict on any image using the helper in the notebook:
+
+```python
+label, confidence = predict_image("my_pet.jpg")
+print(label, confidence)
+```
+
+Or load the saved model elsewhere:
+
+```python
+import cv2, numpy as np
+from tensorflow import keras
+
+model = keras.models.load_model("cats_vs_dogs_mobilenetv2.keras")
+
+img = cv2.cvtColor(cv2.imread("my_pet.jpg"), cv2.COLOR_BGR2RGB)
+img = cv2.resize(img, (160, 160)).astype("float32")
+prob = float(model.predict(img[None, ...])[0, 0])
+print("dog" if prob >= 0.5 else "cat", prob)
+```
+
+> Preprocessing (MobileNetV2 scaling) is built into the saved model, so pass raw RGB pixel values in the 0–255 range.
+
+## Acknowledgements
+
+- Dataset: [Kaggle Dogs vs. Cats](https://www.kaggle.com/c/dogs-vs-cats) (originally from Microsoft's Asirra dataset)
+- Pre-trained weights: MobileNetV2 on ImageNet via `keras.applications`
