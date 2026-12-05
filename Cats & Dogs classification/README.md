@@ -60,3 +60,19 @@ A GPU is strongly recommended (a free Google Colab GPU works well). On CPU, redu
 
 Download `train.zip` from the dataset page and put it in a `data/` folder next to the notebook. The notebook extracts it for you.
 
+### 3. Run the notebook
+
+Run the cells top to bottom.
+
+## Methodology
+
+1. **Data cleaning:** verify and filter corrupt images (PIL + OpenCV).
+2. **Splitting:** train / val / test folder structure.
+3. **Input pipeline:** `image_dataset_from_directory` at 160×160, batch size 32, `prefetch` for speed.
+4. **Augmentation:** random horizontal flip, rotation, zoom and contrast (active only during training).
+5. **Model A, baseline CNN:** 4 conv blocks (32→64→128→256 filters) with BatchNorm and MaxPooling, followed by GlobalAveragePooling, Dropout(0.5) and a sigmoid output.
+6. **Model B, MobileNetV2 transfer learning:**
+   - *Stage 1:* freeze the backbone and train only the new classification head (lr = 1e-3).
+   - *Stage 2:* unfreeze the top ~30 layers (BatchNorm kept frozen) and fine-tune at lr = 1e-5.
+7. **Training aids:** EarlyStopping, ReduceLROnPlateau and ModelCheckpoint, all monitoring validation loss.
+8. **Evaluation:** metrics on the held-out test set, confusion matrices, ROC curves and an error analysis of misclassified images.
