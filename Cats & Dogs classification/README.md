@@ -86,14 +86,7 @@ Run the cells top to bottom.
 
 ## Using the Trained Model
 
-Predict on any image using the helper in the notebook:
-
-```python
-label, confidence = predict_image("my_pet.jpg")
-print(label, confidence)
-```
-
-Or load the saved model elsewhere:
+`predict.ipynb` loads a trained Keras model (`baseline_cnn.keras` or `cats_vs_dogs_mobilenetv2.keras`, both produced by the training notebook.
 
 ## Acknowledgements
 
