@@ -45,7 +45,7 @@ Choose a dataset that has **YOLO-format `.txt` annotations** (or YOLO-segmentati
    (Windows: `C:\Users\<you>\.kaggle\kaggle.json`.)
 3. Or use environment variables: `KAGGLE_USERNAME` and `KAGGLE_KEY`.
 
-## 7. YOLOv11n Architecture / Model Explanation
+## 6. YOLOv11n Architecture / Model Explanation
 
 YOLO ("You Only Look Once") predicts all boxes and classes in **one forward pass** through a CNN. YOLOv11n has three parts:
 
@@ -57,7 +57,7 @@ YOLO ("You Only Look Once") predicts all boxes and classes in **one forward pass
 
 Training loss = **box regression loss (CIoU) + classification loss (BCE) + distribution focal loss (DFL)**. The "n" (nano) variant has about 2.6 M parameters, which is why it is fast and suited to edge devices. Check the Ultralytics docs for the exact current figures.
 
-## 8. Training Procedure
+## 7. Training Procedure
 
 1. Load pretrained `yolo11n.pt` (COCO). Its convolutional filters already encode general visual features.
 2. Fine-tune on the egg dataset (**transfer learning**) with the Ultralytics training pipeline, which includes built-in augmentation (mosaic, flips, HSV colour jitter, scaling).
@@ -73,7 +73,7 @@ Training loss = **box regression loss (CIoU) + classification loss (BCE) + distr
 | Early-stopping patience | 20 | `--patience` |
 | Device | CUDA if available, else CPU | automatic |
 
-## 9. Evaluation Metrics
+## 7. Evaluation Metrics
 
 - **Precision**: of the eggs the model reported, how many were real.
 - **Recall**: of the real eggs, how many were found.
@@ -83,7 +83,7 @@ Training loss = **box regression loss (CIoU) + classification loss (BCE) + distr
 - **Egg-count accuracy**: predicted vs ground-truth eggs per image (MAE and exact-match %).
 - **Plots**: confusion matrix, Precision-Recall curve, F1-confidence curve, training/validation loss curves, sample predictions.
 
-## 10. Results
+## 9. Results
 
 > Results depend on the Kaggle dataset you choose and your hardware, so **run the project and fill in your own numbers** (printed by `python src/evaluate.py`, saved in `runs/eval_test/` and `outputs/`).
 
@@ -98,7 +98,7 @@ Training loss = **box regression loss (CIoU) + classification loss (BCE) + distr
 
 <img width="3000" height="2250" alt="confusion_matrix" src="https://github.com/user-attachments/assets/2ab95554-31e7-416d-a139-43859007a542" />
 
-## 11. How to Run the Project
+## 10. How to Run the Project
 
 ```bash
 # 1. Environment
@@ -110,7 +110,7 @@ pip install -r requirements.txt
 Open `notebooks/egg_detection.ipynb` and run all cells in order. It covers every step, including plots.
 
 
-## 12. Image / Video / Webcam Prediction
+## 11. Image / Video / Webcam Prediction
 
 Results are saved under `outputs/images/`, `outputs/videos/` and `outputs/webcam/`.
 
@@ -121,7 +121,7 @@ Each result shows the original and the annotated image side by side. Every egg g
 ```text
 Total Eggs Detected: 12(or any number)
 ```
-like below
+
 <img width="1680" height="720" alt="Eggs-On-A-Conveyor-Stock-Video_mp4-0017_jpg rf ab13881dce0942f4a3d36c470f8ade74_00000_report" src="https://github.com/user-attachments/assets/d9cee29a-be88-479a-b470-b6f8b5409522" />
 
 
