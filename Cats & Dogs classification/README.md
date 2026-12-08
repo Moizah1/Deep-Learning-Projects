@@ -84,6 +84,17 @@ Run the cells top to bottom.
 | Baseline CNN             |    0.9296     |     0.9345     |   0.924    | 0.9292  |
 | MobileNetV2 (fine-tuned) |    0.9896     |     0.9834     |   0.996    | 0.9897  |
 
+## Using the Trained Model
+
+Predict on any image using the helper in the notebook:
+
+```python
+label, confidence = predict_image("my_pet.jpg")
+print(label, confidence)
+```
+
+Or load the saved model elsewhere:
+
 ## Acknowledgements
 
 - Dataset: [Kaggle Dogs vs. Cats](https://www.kaggle.com/c/dogs-vs-cats) (originally from Microsoft's Asirra dataset)
