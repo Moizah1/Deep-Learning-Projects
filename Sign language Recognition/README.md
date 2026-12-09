@@ -56,32 +56,6 @@ Part B:  video (T frames) ──► CNN per frame (TimeDistributed) ──► (T
 
 ---
 
-## Usage
-
-Run the notebook top to bottom. The datasets download automatically on first use.
-
-1. **Part A** downloads ASL Alphabet, trains the CNN, evaluates it, and defines `predict_letter(img)`.
-2. **Part B** downloads WLASL (or builds the fallback), trains the CNN-LSTM in two phases and evaluates it.
-3. **Part C** gives you the inference tools:
-
-```python
-# Single image -> letter
-predict_letter(cv2.imread("my_hand.jpg"))
-
-# Video file -> word
-predict_video("clip.mp4")
-
-# Live webcam -> sentence of letters (run locally)
-text = run_webcam()            # q = quit, c = clear, backspace = delete
-
-# Live webcam -> words using a sliding window (run locally)
-sentence = run_webcam_words()
-```
-
-**Webcam tips:** hold the sign inside the green box, use a plain background and even lighting, and keep your hand steady. A letter is added after about 15 consecutive confident frames.
-
----
-
 ## Results
 
 | Model | Dataset | Classes | Test accuracy |
