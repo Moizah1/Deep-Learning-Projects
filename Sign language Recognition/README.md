@@ -86,8 +86,8 @@ sentence = run_webcam_words()
 
 | Model | Dataset | Classes | Test accuracy |
 |-------|---------|---------|---------------|
-| CNN | ASL Alphabet | 29 | _your result_ |
-| CNN-LSTM | WLASL | 20 | _your result_ |
+| CNN | ASL Alphabet | 29 | 0.9650 |
+| CNN-LSTM | WLASL | 20 | 0.1034 |
 
 ---
 
