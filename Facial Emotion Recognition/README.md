@@ -46,7 +46,6 @@ pip install tensorflow opencv-python numpy matplotlib seaborn scikit-learn jupyt
    jupyter notebook emotion_recognition.ipynb
    ```
 3. **Run the notebook top to bottom.** Training saves the best model to `emotion_cnn.keras`.
-4. **Start the live demo** in section 7.
 
 ## Notebook sections
 
@@ -69,21 +68,6 @@ pip install tensorflow opencv-python numpy matplotlib seaborn scikit-learn jupyt
 **Inline (7b):** uncomment `run_webcam_inline()` and run it. Stop it with the notebook's **Interrupt kernel** button; the camera is released automatically.
 
 **Single image (7c):** uncomment `predict_image("my_photo.jpg")` and point it at any image containing a face.
-
-To skip training and use an existing model, run the imports and section 6, and load the model first:
-
-```python
-model = keras.models.load_model("emotion_cnn.keras")
-class_names = ['angry', 'disgust', 'fear', 'happy', 'neutral', 'sad', 'surprise']
-```
-
-## Model details
-
-- **Input:** 48x48x1 grayscale image (rescaled to 0-1 inside the model)
-- **Augmentation (training only):** horizontal flip, rotation, zoom, translation
-- **Architecture:** 4 blocks of two 3x3 convolutions with batch norm, ReLU, max pooling, and dropout (32 -> 64 -> 128 -> 256 filters), then global average pooling, a 256-unit dense layer, and a 7-way softmax
-- **Loss / optimizer:** categorical cross-entropy, Adam (lr 1e-3, reduced on plateau)
-- **Class imbalance:** handled with balanced class weights
 
 ### Reason for Expected performance 
 
