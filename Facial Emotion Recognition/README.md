@@ -1,7 +1,6 @@
 # Real-Time Facial Emotion Recognition
 
-Classify human facial expressions from a live webcam feed using a Convolutional Neural Network (CNN) trained on the **FER2013** dataset. Built with **OpenCV**, **TensorFlow**, and **Keras**, and run entirely from a Jupyter notebook.
-
+Classify human facial expressions from a live webcam feed using a Convolutional Neural Network (CNN) trained on the **FER2013** dataset.
 The model recognizes 7 emotions: `angry`, `disgust`, `fear`, `happy`, `neutral`, `sad`, `surprise`.
 
 ## How it works
