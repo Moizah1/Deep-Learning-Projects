@@ -40,12 +40,7 @@ pip install tensorflow opencv-python numpy matplotlib seaborn scikit-learn jupyt
 ## Getting started
 
 1. **Download the dataset** from Kaggle (for example [`msambare/fer2013`](https://www.kaggle.com/datasets/msambare/fer2013)) and extract it so the folder layout matches the structure above. Update `DATA_DIR` in the notebook if you put it elsewhere.
-   - If you only have the original `fer2013.csv`, set `USE_CSV = True` in the optional loader cell.
-2. **Launch Jupyter:**
-   ```bash
-   jupyter notebook emotion_recognition.ipynb
-   ```
-3. **Run the notebook top to bottom.** Training saves the best model to `emotion_cnn.keras`.
+2. **Run the notebook top to bottom.** Training saves the best model to `emotion_cnn.keras`.
 
 ## Notebook sections
 
@@ -76,4 +71,3 @@ A custom CNN on FER2013 typically reaches about **60-68% test accuracy**. This i
 ## Acknowledgments
 
 - **FER2013** dataset: Goodfellow et al., "Challenges in Representation Learning: A report on three machine learning contests" (ICML 2013 workshop)
-- [TensorFlow / Keras](https://www.tensorflow.org/) and [OpenCV](https://opencv.org/)
