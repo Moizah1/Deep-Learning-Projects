@@ -14,11 +14,11 @@ A deep learning project that trains a **Deep Convolutional Generative Adversaria
 3. [Project Structure](#project-structure)
 4. [Requirements](#requirements)
 5. [Installation](#installation)
-7. [Model Architecture](#model-architecture)
-8. [Hyperparameters](#hyperparameters)
-9. [Results](#results)
-10. [Using the Trained Generator](#using-the-trained-generator)
-11. [References](#references)
+6. [Model Architecture](#model-architecture)
+7. [Hyperparameters](#hyperparameters)
+8. [Results](#results)
+9. [Using the Trained Generator](#using-the-trained-generator)
+10. [References](#references)
 
 ---
 
@@ -78,8 +78,6 @@ source venv/bin/activate        # Windows: venv\Scripts\activate
 # 2. Install dependencies
 pip install torch torchvision numpy matplotlib jupyter imageio
 ```
-
-The MNIST dataset is downloaded automatically on the first run.
 
 ## Model Architecture
 
