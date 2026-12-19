@@ -75,17 +75,6 @@ The Fashion MNIST dataset (60,000 training images, 10,000 test images, 28x28 gra
 | Confidence chart | Bar chart of the model's confidence across all 10 classes |
 | Training curves | Expandable view of accuracy/loss curves when a model is freshly trained |
 
-## Model Architecture
-
-```
-Conv2D(32, 3x3, relu) → MaxPooling2D
-Conv2D(64, 3x3, relu) → MaxPooling2D
-Conv2D(64, 3x3, relu)
-Flatten
-Dense(64, relu) → Dropout(0.3)
-Dense(10, softmax)
-```
-
 ## Expected Results
 
 With the default settings (10 epochs, batch size 64), the model typically reaches **~91-92% test accuracy**. Adjust epochs, batch size, or the architecture to experiment with performance.
