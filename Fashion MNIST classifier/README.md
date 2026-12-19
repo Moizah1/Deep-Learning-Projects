@@ -22,7 +22,7 @@ A convolutional neural network (CNN) built with TensorFlow/Keras that classifies
 Install everything:
 
 ```bash
-pip install -r requirements.txt jupyter matplotlib
+pip install -r requirements.txt
 ```
 
 ## Usage
@@ -47,7 +47,7 @@ pip install -r requirements.txt jupyter matplotlib
 
 The Fashion MNIST dataset (60,000 training images, 10,000 test images, 28x28 grayscale) downloads automatically on first run via `tensorflow.keras.datasets.fashion_mnist`.
 
-## Notebook Walkthrough
+## Notebook Overview
 
 | Section | Description |
 |---|---|
