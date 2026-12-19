@@ -14,7 +14,6 @@ A deep learning project that trains a **Deep Convolutional Generative Adversaria
 3. [Project Structure](#project-structure)
 4. [Requirements](#requirements)
 5. [Installation](#installation)
-6. [How to Run](#how-to-run)
 7. [Model Architecture](#model-architecture)
 8. [Hyperparameters](#hyperparameters)
 9. [Results](#results)
@@ -79,17 +78,6 @@ source venv/bin/activate        # Windows: venv\Scripts\activate
 # 2. Install dependencies
 pip install torch torchvision numpy matplotlib jupyter imageio
 ```
-
-## How to Run
-
-**Locally**
-
-**Run All** the cells from top to bottom.
-
-**Google Colab**
-1. Upload the notebook to [colab.research.google.com](https://colab.research.google.com).
-2. Go to **Runtime -> Change runtime type -> GPU**.
-3. Choose **Runtime -> Run all**.
 
 The MNIST dataset is downloaded automatically on the first run.
 
