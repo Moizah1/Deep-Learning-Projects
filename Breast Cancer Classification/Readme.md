@@ -59,7 +59,7 @@ The evaluation, plots, and the predictive system below all use the scikit-learn 
 ## Usage
 
 ### Notebook
-Open `breast_cancer.ipynb` in Jupyter and run all cells (already executed — outputs are visible without re-running).
+Open `breast_cancer.ipynb` in Jupyter and run all cells.
 
 Both expect `data.csv` to be in the same directory.
 
@@ -71,10 +71,8 @@ The last section of the notebook shows how to score a single new sample:
 2. Reshape to a single row and apply the fitted `scaler`
 3. Call `model.predict()` / `model.predict_proba()` on the scaled sample
 
-This is a template for scoring new patients — swap in real feature values for `input_data`.
-
 ## Requirements
 
 - Python 3.8+
 - `pandas`, `numpy`, `scikit-learn`, `matplotlib`
-- `tensorflow` (for the Keras model section)
+- `tensorflow`
