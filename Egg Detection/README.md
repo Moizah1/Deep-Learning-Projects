@@ -40,7 +40,7 @@ Choose a dataset that has **YOLO-format `.txt` annotations** (or YOLO-segmentati
 
 ## Results
 
-> Results depend on the Kaggle dataset you choose and your hardware, so **run the project and fill in your own numbers** (printed by `python src/evaluate.py`, saved in `runs/eval_test/` and `outputs/`).
+> Results depend on the Kaggle dataset you choose and your hardware.
 
 | Metric (test set) | Value |
 |---|---|
