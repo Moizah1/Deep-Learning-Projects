@@ -109,15 +109,6 @@ This will download MNIST automatically (cached by Keras under
 `~/.keras/datasets/`), train the model, print progress and metrics to the
 console, and write all plots plus the saved model to `outputs/`.
 
-## Expected Results
-
-With the default architecture, you should typically see:
-- **Test accuracy:** ~97–98%
-- **Training time:** a few minutes on CPU, seconds per epoch on GPU
-
-Exact numbers will vary slightly run to run due to random weight
-initialization, even with the fixed seed, across different hardware/backends.
-
 ## Using the Saved Model
 
 ```python
