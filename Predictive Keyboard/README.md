@@ -29,9 +29,7 @@ A deep learning project that takes a sentence prefix (for example `"the presiden
 
 ## Quick start
 
-Open Or upload the notebook to [Google Colab](https://colab.research.google.com), choose a GPU runtime, and run all cells.
-
-Then run all cells top to bottom. The last interactive cell shows a text box: start typing and click a suggestion to insert it.
+Open the notebook, then run all cells top to bottom. The last interactive cell shows a text box: start typing and click a suggestion to insert it.
 
 ## Configuration
 
