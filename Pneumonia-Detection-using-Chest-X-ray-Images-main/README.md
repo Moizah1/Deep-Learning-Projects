@@ -5,10 +5,6 @@ learning (MobileNetV2, VGG16, ResNet50 & DenseNET121 pretrained on ImageNet) on 
 [Chest X-Ray Images (Pneumonia)](https://www.kaggle.com/datasets/paultimothymooney/chest-xray-pneumonia)
 dataset, plus a Streamlit app for interactive inference.
 
-> ⚠️ **Disclaimer:** This is a research/educational project, not a certified diagnostic tool.
-> It has not been clinically validated. Do not use it for real medical decisions — always
-> consult a qualified physician or radiologist.
-
 ---
 
 ## Project Structure
@@ -157,3 +153,8 @@ After training, results are:
 Dataset: Kermany, Zhang, Goldbaum — Chest X-Ray Images (Pneumonia), distributed via
 [Kaggle](https://www.kaggle.com/datasets/paultimothymooney/chest-xray-pneumonia). Check the dataset
 page for its specific license terms before any redistribution or commercial use.
+
+> ⚠️ **Disclaimer:** This is a research/educational project, not a certified diagnostic tool.
+> It has not been clinically validated. Do not use it for real medical decisions — always
+> consult a qualified physician or radiologist.
+
