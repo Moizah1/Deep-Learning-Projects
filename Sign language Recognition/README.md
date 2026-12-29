@@ -64,9 +64,3 @@ Part B:  video (T frames) ──► CNN per frame (TimeDistributed) ──► (T
 | CNN-LSTM | WLASL | 20 | 0.1034 |
 
 ---
-
-## Acknowledgements
-
-- **ASL Alphabet** dataset by Akash Nagaraj ([Kaggle](https://www.kaggle.com/datasets/grassknoted/asl-alphabet))
-- **WLASL**: Li et al., *Word-level Deep Sign Language Recognition from Video: A New Large-scale Dataset and Methods Comparison*, WACV 2020. Processed copy by risangbaskoro on Kaggle.
-- **MobileNetV2**: Sandler et al., 2018 (ImageNet-pretrained weights via Keras)
